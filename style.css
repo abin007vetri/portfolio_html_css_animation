@@ -1,0 +1,231 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Playwrite GB S", cursive;
+}
+#logoimg {
+  width: 150px;
+  height: 100px;
+}
+header {
+  margin-left: 100px;
+}
+header > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header ul {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  margin-right: 30px;
+}
+header a {
+  text-decoration: none;
+  font-size: 25px;
+  color: black;
+}
+/*   A CSS PSEUDO CLASS IS A KEYWORD THAT CAN BE ADDED TO A SELECTOR , TO DEFINE A STYLE FOR A SPECIAL STATE OF AN ELEMENT 
+:HOVER - WHEN MOUSE IS OVER AN ELEMENT
+:FOCUS-WHEN AN ELEMENT HAS FOCUS
+:ACTIVE - WHEN AN ELEMENT IS BEING ACTIVATED
+:LINK- UNVISITED linkS
+:VISITED-VISITED linkS*/
+header a:hover {
+  color: red;
+  text-decoration: underline;
+}
+/* DESCENDANT COMBINATOR (SPACE)
+THE DESCENDANT COMBINATOR MATCHES ALL ELEMENTS THAT ARE DESCENDANS (CHILDREN,GRANDCHILDREN,ETC.)OF A SPECIFIED ::-webkit-progress-inner-element
+
+CHILD COMBINATOR
+*/
+#home {
+  margin-left: 100px;
+  margin-top: 250px;
+  position: relative;
+}
+#home h1 {
+  font-family: "cause", cursive;
+  margin-bottom: 40px;
+}
+#homecontents {
+  width: 35%;
+}
+#home p {
+  font-size: large;
+  text-align: justify;
+  /* intsead of giving margin top  margin bottom: 
+    
+    margin bottom 40px
+    margin top 40px; */
+  margin: 40px 0px;
+}
+#home a {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  border-radius: 20%;
+  padding: 10px;
+}
+#about {
+  margin-left: 100px;
+  margin-top: 100px;
+}
+.headingcontainer {
+  text-align: center;
+}
+.headingcontainer h3 {
+  color: green;
+}
+#aboutimage img {
+  width: 80%;
+}
+#aboutcontainer {
+  display: flex;
+}
+#aboutcontents ul {
+  list-style-type: none;
+}
+#aboutcontents p {
+  font-weight: bold;
+  text-align: center;
+  margin-right: 30px;
+  margin-bottom: 30px;
+  font-size: large;
+}
+#aboutcontents li {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+#skills {
+  margin-left: 100px;
+  margin-top: 100px;
+}
+#skillscontainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.chartcontainer {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.basebar {
+  height: 7px;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  top: 27px;
+}
+#basebar {
+  height: 7px;
+  width: 89%;
+  background-color: orange;
+  position: absolute;
+  top: 27px;
+}
+#cssbar {
+  height: 7px;
+  width: 82%;
+  background-color: orange;
+  position: absolute;
+  top: 27px;
+}
+#javascriptbar {
+  height: 7px;
+  width: 84%;
+  background-color: orange;
+  position: absolute;
+  top: 27px;
+}
+#reactbar {
+  height: 7px;
+  width: 72%;
+  background-color: orange;
+  position: absolute;
+  top: 27px;
+}
+
+#iconcontainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px;
+}
+.eachicon > a {
+  color: black;
+  font-size: 40px;
+}
+#contacts {
+  color: orange;
+}
+footer p {
+  text-align: center;
+  margin-top: 40px;
+  font-weight: bold;
+  font-size: large;
+  margin-left: 100px;
+}
+#homeimage {
+  position: absolute;
+  width: 60%;
+  height: 70vh;
+  right: 0;
+}
+#homeimage img {
+  position: absolute;
+  height: 100%;
+
+  top: -450px;
+  left: 100px;
+}
+#girlimg {
+  left: -650px;
+}
+.eachicon:hover{
+  background-color: red;
+  border-radius: 50%;
+  background-image: linear-gradient(30deg,red,green,orange);
+  animation-name: myAnim;
+  animation-duration: 3s;
+
+}
+.eachicon:hover a{
+  color: white;
+}
+@keyframes myAnim{
+  0%{
+    transform: rotate(30deg); background-image: linear-gradient(60deg,red,green,orange);
+
+  }
+  25%{
+    transform: rotate(-30deg);background-image: linear-gradient(90deg,red,green,orange);
+
+  }
+  50%{
+    transform: rotate(30deg);background-image: linear-gradient(120deg,red,green,orange);
+
+  }
+  75%{
+    transform: rotate(-30deg);background-image: linear-gradient(150deg,red,green,orange);
+
+  }
+  100%{
+    transform: rotate(30deg);background-image: linear-gradient(180deg,red,green,orange);
+  }
+}
+::-webkit-scrollbar{
+  width: 10px;
+}
+::-webkit-scrollbar-track{
+  background-color: rgb(229, 221, 4);
+}
+::-webkit-scrollbar-thumb{
+  background-color: green;
+}
+html{
+  scroll-behavior: smooth;
+}
